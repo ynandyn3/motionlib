@@ -1,0 +1,113 @@
+{
+  "type": "style",
+  "id": "annotation-rose",
+  "version": "0.1.0",
+  "dependencies": {
+    "npm": {},
+    "assets": [
+      "noto-sans-sc-regular@1.0.0",
+      "source-han-sans-cn-heavy@1.0.0",
+      "studio-falloff@0.1.0"
+    ]
+  },
+  "params": {},
+  "usage": "从参考片 1:39 深色界面及粉色“新对话”标注提取的演示风格。",
+  "changelog": [
+    "0.1.0 将原片局部标注外观映射到章节模板，作为换肤调用示例。"
+  ],
+  "tags": [
+    "界面标注",
+    "玫粉",
+    "深色"
+  ],
+  "tokens": {
+    "palette": {
+      "background": "#0C0C12",
+      "surface": "#382137",
+      "primary": "#F9B2D7",
+      "secondary": "#292733",
+      "accent": "#EB539C",
+      "text": "#FFF6FA",
+      "textMuted": "#C9B9C7",
+      "series": [
+        "#EC5C9D",
+        "#AC5297"
+      ]
+    },
+    "typography": {
+      "display": {
+        "fontId": "source-han-sans-cn-heavy@1.0.0",
+        "weight": 900,
+        "letterSpacing": 0,
+        "lineHeight": 1.12,
+        "textTransform": "none"
+      },
+      "heading": {
+        "fontId": "source-han-sans-cn-heavy@1.0.0",
+        "weight": 900,
+        "letterSpacing": 0,
+        "lineHeight": 1.12,
+        "textTransform": "none"
+      },
+      "body": {
+        "fontId": "noto-sans-sc-regular@1.0.0",
+        "weight": 400,
+        "letterSpacing": 0,
+        "lineHeight": 1.15,
+        "textTransform": "none"
+      },
+      "numeric": {
+        "fontId": "source-han-sans-cn-heavy@1.0.0",
+        "weight": 900,
+        "letterSpacing": 0,
+        "lineHeight": 1.12,
+        "textTransform": "none"
+      }
+    },
+    "material": {
+      "fill": "linearGradient",
+      "stroke": "1.5px solid #ED61A7",
+      "radius": 9,
+      "shadow": "inset 0 1px 3px #FAAFDA55, 0 4px 12px #08070B66",
+      "glow": "none",
+      "grain": 0,
+      "blur": 0
+    },
+    "decorations": {},
+    "background": "studio-falloff@0.1.0"
+  },
+  "provides": {
+    "slots": [
+      "palette.background",
+      "palette.surface",
+      "palette.primary",
+      "palette.secondary",
+      "palette.accent",
+      "palette.text",
+      "palette.textMuted",
+      "palette.series",
+      "material.fill",
+      "material.stroke",
+      "material.radius",
+      "material.shadow",
+      "material.glow",
+      "material.grain",
+      "material.blur",
+      "typography.display",
+      "typography.heading",
+      "typography.body",
+      "typography.numeric"
+    ],
+    "typography": [
+      "display",
+      "heading",
+      "body",
+      "numeric"
+    ],
+    "decorationAnchors": [],
+    "scripts": [
+      "latin",
+      "cjk"
+    ]
+  }
+}

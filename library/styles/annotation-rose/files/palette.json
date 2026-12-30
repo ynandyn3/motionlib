@@ -1,0 +1,27 @@
+{
+  "name": "玫粉批注",
+  "style": "annotation-rose@0.1.1",
+  "background": "studio-falloff@0.1.0",
+  "palette": {
+    "background": "#0C0C12",
+    "surface": "#382137",
+    "primary": "#F9B2D7",
+    "secondary": "#292733",
+    "accent": "#EB539C",
+    "text": "#FFF6FA",
+    "textMuted": "#C9B9C7",
+    "series": [
+      "#EC5C9D",
+      "#AC5297"
+    ]
+  },
+  "material": {
+    "fill": "linearGradient",
+    "stroke": "1.5px solid #ED61A7",
+    "radius": 9,
+    "shadow": "inset 0 1px 3px #FAAFDA55, 0 4px 12px #08070B66",
+    "glow": "none",
+    "grain": 0,
+    "blur": 0
+  }
+}

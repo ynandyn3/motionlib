@@ -1,0 +1,20 @@
+import type { ComponentType } from 'react';
+import type { z } from 'zod';
+import type { Manifest, CallConfig } from '../contracts';
+import type { Timeline } from '../runtime/layout';
+export type TemplateProps = Pick<CallConfig, 'format' | 'params'>;
+export type Asset = {
+  manifest: Manifest;
+  base: string;
+  hash: string;
+  Template?: ComponentType<TemplateProps>;
+  Background?: ComponentType<{ params: Record<string, unknown> }>;
+  schema?: z.ZodType<Record<string, unknown>>;
+  motion?: unknown;
+  layout?: unknown;
+  capacity?: unknown;
+  transition?: { frames: number };
+  timeline?: Timeline;
+  decorations?: Record<string, ComponentType>;
+};
+export type Registry = Record<string, Asset>;

@@ -1,0 +1,17 @@
+{
+  "template": "title-punch@0.1.0-review.1",
+  "variant": "styled",
+  "style": "white-model@1.0.0",
+  "background": "solid@1.0.0",
+  "format": "landscape",
+  "fps": 30,
+  "durationInFrames": null,
+  "params": {
+    "text": "Antigravity",
+    "logo": "",
+    "at": 0.2,
+    "overshoot": 0.05,
+    "showLogo": true,
+    "context": true
+  }
+}

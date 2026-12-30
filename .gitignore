@@ -1,0 +1,17 @@
+node_modules/
+.cache/
+out/
+renders/
+dist/
+.DS_Store
+
+recycle/
+library/local/
+reference_inbox/
+
+# Local credentials and environment overrides
+.env
+.env.*
+!.env.example
+*.pem
+*.key

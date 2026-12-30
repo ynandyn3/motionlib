@@ -1,0 +1,116 @@
+{
+  "type": "template",
+  "id": "compare-cards",
+  "name": "四卡依次点亮",
+  "category": "interface",
+  "tags": [
+    "白模",
+    "口播",
+    "审稿",
+    "Antigravity",
+    "对比",
+    "卡片",
+    "交错",
+    "依次出现",
+    "层级",
+    "方案"
+  ],
+  "version": "0.1.0-review.1",
+  "dependencies": {
+    "npm": {
+      "remotion": "4.0.549",
+      "react": "19.3.1",
+      "zod": "4.6.7"
+    },
+    "assets": [
+      "white-model@1.0.0"
+    ]
+  },
+  "params": {
+    "text": "免费版",
+    "title2": "基础版",
+    "title3": "专业版",
+    "title4": "旗舰版",
+    "detail1": "基础功能",
+    "detail2": "标准功能",
+    "detail3": "进阶功能",
+    "detail4": "完整功能",
+    "order": [
+      1,
+      3,
+      4,
+      2
+    ],
+    "times": [
+      0.38,
+      3.18,
+      4.08,
+      7.54
+    ],
+    "mutedOpacity": 0.26,
+    "selected": [
+      3,
+      4
+    ],
+    "context": true
+  },
+  "usage": "白模审稿版。四卡先淡显，按口播逐项点亮。默认顺序 1、3、4、2，可调整为顺序出现。",
+  "previewStyle": "white-model@1.0.0",
+  "changelog": [
+    "0.1.0-review.1 根据用户截图与原片抽样制作，待确认节奏。"
+  ],
+  "variants": [
+    "styled"
+  ],
+  "formats": [
+    "landscape",
+    "portrait"
+  ],
+  "durationInFrames": 300,
+  "capacity": {
+    "landscape": {
+      "text": 10,
+      "title2": 10,
+      "title3": 10,
+      "title4": 10,
+      "detail1": 14,
+      "detail2": 14,
+      "detail3": 14,
+      "detail4": 14
+    },
+    "portrait": {
+      "text": 10,
+      "title2": 10,
+      "title3": 10,
+      "title4": 10,
+      "detail1": 14,
+      "detail2": 14,
+      "detail3": 14,
+      "detail4": 14
+    }
+  },
+  "styleRequirements": {
+    "slots": [
+      "palette.background",
+      "palette.surface",
+      "palette.primary",
+      "palette.secondary",
+      "palette.accent",
+      "palette.text",
+      "palette.textMuted",
+      "material.fill",
+      "material.radius",
+      "material.stroke",
+      "material.shadow"
+    ],
+    "typography": [
+      "display",
+      "heading",
+      "body",
+      "numeric"
+    ],
+    "decorationAnchors": [],
+    "minContrast": 4.5,
+    "cjk": true
+  }
+}

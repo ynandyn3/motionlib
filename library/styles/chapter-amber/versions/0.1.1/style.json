@@ -1,0 +1,118 @@
+{
+  "type": "style",
+  "id": "chapter-amber",
+  "version": "0.1.1",
+  "dependencies": {
+    "npm": {},
+    "assets": [
+      "noto-sans-sc-regular@1.0.0",
+      "source-han-sans-cn-heavy@1.0.0",
+      "studio-falloff@0.1.0"
+    ]
+  },
+  "params": {},
+  "usage": "教程章节过场，深墨底、琥珀编号、象牙键帽与金属底座。",
+  "changelog": [
+    "0.1.0 参考片章节外观审稿版。",
+    "0.1.1 增加金属反射与键面釉色。"
+  ],
+  "tags": [
+    "章节",
+    "琥珀",
+    "金属"
+  ],
+  "tokens": {
+    "palette": {
+      "background": "#090D15",
+      "surface": "#EEEAE2",
+      "primary": "#E8B588",
+      "secondary": "#4F5360",
+      "accent": "#F19E53",
+      "text": "#F4F0DF",
+      "textMuted": "#B4B3B0",
+      "series": [
+        "#F3CC69",
+        "#E79557"
+      ]
+    },
+    "typography": {
+      "display": {
+        "fontId": "source-han-sans-cn-heavy@1.0.0",
+        "weight": 900,
+        "letterSpacing": 0,
+        "lineHeight": 1.12,
+        "textTransform": "none"
+      },
+      "heading": {
+        "fontId": "source-han-sans-cn-heavy@1.0.0",
+        "weight": 900,
+        "letterSpacing": 0,
+        "lineHeight": 1.12,
+        "textTransform": "none"
+      },
+      "body": {
+        "fontId": "noto-sans-sc-regular@1.0.0",
+        "weight": 400,
+        "letterSpacing": 0,
+        "lineHeight": 1.15,
+        "textTransform": "none"
+      },
+      "numeric": {
+        "fontId": "source-han-sans-cn-heavy@1.0.0",
+        "weight": 900,
+        "letterSpacing": 0,
+        "lineHeight": 1.12,
+        "textTransform": "none"
+      }
+    },
+    "material": {
+      "fill": "solid",
+      "stroke": "1px solid #EEE7DA88",
+      "radius": 8,
+      "shadow": "inset 1px 3px 4px #FFFBF1CC, inset -2px -4px 6px #48454B77, 0 5px 12px #00000055",
+      "glow": "none",
+      "grain": 0,
+      "blur": 0,
+      "finishes": {
+        "metal": "linear-gradient(164deg, #E4DED2 1%, #B2AEA7 27%, #8A898A 57%, #D6D0C4 80%, #4C505B 95%)",
+        "enamel": "linear-gradient(140deg, #F8F5EF 0%, #E9E6DE 56%, #DAD6D0 100%)"
+      }
+    },
+    "decorations": {},
+    "background": "studio-falloff@0.1.0"
+  },
+  "provides": {
+    "slots": [
+      "palette.background",
+      "palette.surface",
+      "palette.primary",
+      "palette.secondary",
+      "palette.accent",
+      "palette.text",
+      "palette.textMuted",
+      "palette.series",
+      "material.fill",
+      "material.stroke",
+      "material.radius",
+      "material.shadow",
+      "material.glow",
+      "material.grain",
+      "material.blur",
+      "typography.display",
+      "typography.heading",
+      "typography.body",
+      "typography.numeric"
+    ],
+    "typography": [
+      "display",
+      "heading",
+      "body",
+      "numeric"
+    ],
+    "decorationAnchors": [],
+    "scripts": [
+      "latin",
+      "cjk"
+    ]
+  }
+}

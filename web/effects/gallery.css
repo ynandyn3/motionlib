@@ -1,0 +1,246 @@
+.fx {
+  scroll-margin-top: 20px;
+}
+.fx .toolbar {
+  margin-bottom: 17px;
+}
+.fx-play {
+  height: 35px;
+  font-size: 14px;
+}
+.fx-tabs,
+.fx-tools,
+.fx-pages,
+.fx-line,
+.fx-lang {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.fx-tools,
+.fx-line,
+.fx-lang {
+  justify-content: space-between;
+}
+.fx-tools {
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 14px;
+}
+.fx-tabs {
+  gap: 5px;
+}
+.fx-tabs button {
+  border-radius: 7px;
+  white-space: nowrap;
+  padding: 10px 13px;
+  font-weight: 500;
+}
+.fx-tabs button[aria-pressed='true'] {
+  background: #272823;
+  color: #fff;
+}
+.fx-tabs span {
+  opacity: 0.75;
+  font:
+    12px Menlo,
+    monospace;
+}
+.fx-line {
+  font-size: 13px;
+  color: #676962;
+  margin: 15px 0 21px;
+}
+.fx-pages {
+  justify-content: center;
+  gap: 13px;
+  color: #33342f;
+  font-size: 14px;
+}
+.fx-pages select,
+.fx-lang select {
+  border: 1px solid #dedfd8;
+  background: white;
+  border-radius: 6px;
+  padding: 6px 8px;
+}
+.fx > .fx-pages {
+  margin: 36px 0 15px;
+}
+.fx a {
+  color: #ab391c;
+  text-underline-offset: 3px;
+}
+.fx .cover.motion {
+  aspect-ratio: 2.38;
+  background: #101b3d;
+}
+.fx .cover canvas,
+.fx-detail canvas {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+.fx .cover.motion canvas {
+  object-fit: fill;
+}
+.fx .info > div {
+  display: block;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  font-size: 13px;
+  line-height: 1.4;
+  margin-top: 4px;
+}
+.fx .caption {
+  gap: 9px;
+}
+.copy-prompt {
+  border: 1px solid #deded9;
+  padding: 8px 10px;
+  font-size: 13px;
+  gap: 6px;
+  white-space: nowrap;
+  color: #484940;
+  border-radius: 7px;
+}
+.copy-prompt:hover,
+.fx-pages button:not(:disabled):hover {
+  background: var(--shade);
+  color: #b43213;
+}
+.fx-text {
+  font-size: 15px;
+  line-height: 1.7;
+  padding: 15px;
+  background: #f6f6f2;
+  border-radius: 9px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  margin-top: 13px;
+  max-height: 37dvh;
+  overflow: auto;
+  user-select: all;
+}
+.fx-detail {
+  height: min(77dvh, 790px);
+  grid-template-columns: minmax(0, 1fr) min(38vw, 400px);
+}
+.fx-detail .bar {
+  font-size: 14px;
+}
+.fx-detail strong {
+  color: #75756f;
+  font-weight: 400;
+}
+.fx-detail p {
+  font-size: 14px;
+  line-height: 1.6;
+}
+.fx-source {
+  text-align: center;
+  margin-top: 32px;
+}
+.fx .filters select {
+  max-width: 180px;
+}
+.fx-lang {
+  margin-top: 23px;
+}
+@media (max-width: 850px) {
+  .fx .fx-detail {
+    height: auto;
+  }
+  .fx .screen {
+    height: 47dvh;
+  }
+  .fx-detail .bar:first-child > span {
+    max-width: none;
+  }
+  .fx .fx-tools .filters {
+    width: auto;
+  }
+  .fx-detail .bar {
+    font-size: 13px;
+  }
+}
+@media (max-width: 600px) {
+  .fx-tabs {
+    gap: 1px;
+  }
+  .fx-tabs button {
+    font-size: 13px;
+    gap: 4px;
+    padding: 9px 6px;
+  }
+  .fx-tabs span {
+    font-size: 11px;
+  }
+  .fx .filters select {
+    max-width: 42vw;
+  }
+  .fx .screen {
+    height: 39dvh;
+  }
+  .fx-line {
+    gap: 10px;
+  }
+  .fx .fx-pages {
+    width: 100%;
+  }
+  .fx-detail .bar {
+    font-size: 12px;
+  }
+}
+.fx-bar {
+  position: relative;
+}
+.fx-bar input {
+  position: absolute;
+  top: -5px;
+  width: calc(100% - 40px);
+  margin: 0;
+  accent-color: #fa7655;
+  cursor: pointer;
+  height: 12px;
+}
+.fx .mixed .cover.motion {
+  aspect-ratio: 16/9 !important;
+}
+.fx .mixed .cover.motion canvas {
+  object-fit: contain;
+}
+.fx-detail .inspector {
+  padding-top: 38px;
+}
+.fx-detail .fx-text {
+  max-height: 30dvh;
+}
+.fx-detail .inspector .primary {
+  position: sticky;
+  bottom: 0;
+  z-index: 1;
+}
+.fx-detail .inspector p {
+  margin: 9px 0;
+}
+.fx .cover.vibe {
+  aspect-ratio: 16/9 !important;
+  background: #141519;
+}
+.fx .cover video,
+.fx-detail video {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: contain;
+}
+.fx .cover.vibe [role='alert'],
+.fx-detail .stage [role='alert'] {
+  position: absolute;
+  color: white;
+  background: #292929;
+  padding: 8px;
+}

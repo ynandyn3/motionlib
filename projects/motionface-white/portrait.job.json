@@ -1,0 +1,60 @@
+{
+  "format": "portrait",
+  "fps": 30,
+  "style": "white-model@1.0.0",
+  "segments": [
+    {
+      "template": "fisheye-message@0.1.0-review.1",
+      "text": "通行码",
+      "params": {
+        "context": true,
+        "source": "",
+        "sender": "消息通知",
+        "time": "今天  09:41",
+        "line1": "你提交的申请已通过审核，",
+        "line2": "请在预约时间内到达现场。",
+        "prefix": "打开",
+        "text": "通行码",
+        "suffix": "，扫码进入。",
+        "line4": "请保留这条消息。",
+        "strength": 1,
+        "moire": 0.14,
+        "vignette": 0.28,
+        "at": 1.04,
+        "wipe": 0.32,
+        "region": [
+          0.28,
+          0.55,
+          0.22,
+          0.08
+        ]
+      },
+      "start": 0,
+      "end": 2.033333333333333,
+      "transition": "cut"
+    },
+    {
+      "template": "pip-spiral@0.1.0-review.1",
+      "text": "内容工作台",
+      "params": {
+        "context": true,
+        "subject": "",
+        "screen": "",
+        "text": "内容工作台",
+        "card1": "素材与目标",
+        "card2": "人物与场景",
+        "card3": "内容分镜",
+        "card4": "运动约束",
+        "start": 0.42,
+        "settle": 1.52,
+        "angle": 23,
+        "window": 0.445,
+        "push": 1.72,
+        "inset": 0
+      },
+      "start": 2.033333333333333,
+      "end": 5.1,
+      "transition": "cut"
+    }
+  ]
+}

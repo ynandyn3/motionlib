@@ -1,0 +1,20 @@
+{
+  "type": "background",
+  "id": "studio-falloff",
+  "version": "0.1.0",
+  "dependencies": {
+    "npm": {
+      "remotion": "4.0.549"
+    },
+    "assets": []
+  },
+  "params": {},
+  "usage": "使用风格的背景色和次色生成静态椭圆棚光。",
+  "changelog": [
+    "0.1.0 首次建立可换色的棚光背景。"
+  ],
+  "tags": [
+    "摄影棚",
+    "暗角"
+  ]
+}

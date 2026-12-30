@@ -1,0 +1,113 @@
+{
+  "type": "template",
+  "id": "fisheye-message",
+  "name": "鱼眼畸变 · 短信高亮",
+  "category": "interface",
+  "tags": [
+    "Motion Face",
+    "白模",
+    "白膜",
+    "审稿",
+    "Fisheye",
+    "鱼眼",
+    "摩尔纹",
+    "暗角",
+    "消息",
+    "关键词",
+    "屏幕特效"
+  ],
+  "version": "0.1.0-review.1",
+  "dependencies": {
+    "npm": {
+      "remotion": "4.0.549",
+      "react": "19.3.1",
+      "zod": "4.6.7"
+    },
+    "assets": [
+      "white-model@1.0.0"
+    ]
+  },
+  "params": {
+    "context": true,
+    "source": "",
+    "sender": "消息通知",
+    "time": "今天  09:41",
+    "line1": "你提交的申请已通过审核，",
+    "line2": "请在预约时间内到达现场。",
+    "prefix": "打开",
+    "text": "通行码",
+    "suffix": "，扫码进入。",
+    "line4": "请保留这条消息。",
+    "strength": 1,
+    "moire": 0.14,
+    "vignette": 0.28,
+    "at": 1.04,
+    "wipe": 0.32,
+    "region": [
+      0.28,
+      0.55,
+      0.22,
+      0.08
+    ]
+  },
+  "usage": "短信界面随镜头弯曲偏移，关键词从左向右点亮。可替换截图或录屏，调整鱼眼强度、摩尔纹和暗角。",
+  "previewStyle": "white-model@1.0.0",
+  "changelog": [
+    "0.1.0-review.1 基于 Motion Face 播放器关键帧独立制作横竖屏白模，节奏待审。"
+  ],
+  "variants": [
+    "styled"
+  ],
+  "formats": [
+    "landscape",
+    "portrait"
+  ],
+  "durationInFrames": 61,
+  "capacity": {
+    "landscape": {
+      "text": 8,
+      "sender": 14,
+      "time": 16,
+      "line1": 18,
+      "line2": 18,
+      "line4": 18,
+      "prefix": 10,
+      "suffix": 12
+    },
+    "portrait": {
+      "text": 8,
+      "sender": 14,
+      "time": 16,
+      "line1": 18,
+      "line2": 18,
+      "line4": 18,
+      "prefix": 10,
+      "suffix": 12
+    }
+  },
+  "styleRequirements": {
+    "slots": [
+      "palette.background",
+      "palette.surface",
+      "palette.primary",
+      "palette.secondary",
+      "palette.accent",
+      "palette.text",
+      "palette.textMuted",
+      "material.fill",
+      "material.radius",
+      "material.stroke",
+      "material.shadow"
+    ],
+    "typography": [
+      "display",
+      "heading",
+      "body",
+      "numeric"
+    ],
+    "decorationAnchors": [],
+    "minContrast": 4.5,
+    "cjk": true
+  },
+  "prompt": "调用下方固定版本的 Remotion 模板。让短信或屏幕素材整体产生径向鱼眼畸变，近处字大、边缘弯曲，视点缓慢向侧面移，叠加细密摩尔纹和暗角。到口播关键词时从左向右扫亮词组并停住。用指定风格绑定外观，保留同一投影和运镜。"
+}

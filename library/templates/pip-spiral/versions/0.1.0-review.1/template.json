@@ -1,0 +1,100 @@
+{
+  "type": "template",
+  "id": "pip-spiral",
+  "name": "画中画旋落交接",
+  "category": "interface",
+  "tags": [
+    "Motion Face",
+    "白模",
+    "白膜",
+    "审稿",
+    "口播",
+    "旋转",
+    "转场",
+    "画中画",
+    "小窗",
+    "工作台",
+    "录屏"
+  ],
+  "version": "0.1.0-review.1",
+  "dependencies": {
+    "npm": {
+      "remotion": "4.0.549",
+      "react": "19.3.1",
+      "zod": "4.6.7"
+    },
+    "assets": [
+      "white-model@1.0.0"
+    ]
+  },
+  "params": {
+    "context": true,
+    "subject": "",
+    "screen": "",
+    "text": "内容工作台",
+    "card1": "素材与目标",
+    "card2": "人物与场景",
+    "card3": "内容分镜",
+    "card4": "运动约束",
+    "start": 0.42,
+    "settle": 1.52,
+    "angle": 23,
+    "window": 0.445,
+    "push": 1.72,
+    "inset": 0
+  },
+  "usage": "全屏人物收成圆角方窗，沿弧线旋落右下，回正锁定。工作台独立推近。人物和主画面都能替换。",
+  "previewStyle": "white-model@1.0.0",
+  "changelog": [
+    "0.1.0-review.1 基于 Motion Face 播放器关键帧独立制作横竖屏白模，节奏待审。"
+  ],
+  "variants": [
+    "styled"
+  ],
+  "formats": [
+    "landscape",
+    "portrait"
+  ],
+  "durationInFrames": 92,
+  "capacity": {
+    "landscape": {
+      "text": 14,
+      "card1": 8,
+      "card2": 8,
+      "card3": 8,
+      "card4": 8
+    },
+    "portrait": {
+      "text": 14,
+      "card1": 8,
+      "card2": 8,
+      "card3": 8,
+      "card4": 8
+    }
+  },
+  "styleRequirements": {
+    "slots": [
+      "palette.background",
+      "palette.surface",
+      "palette.primary",
+      "palette.secondary",
+      "palette.accent",
+      "palette.text",
+      "palette.textMuted",
+      "material.fill",
+      "material.radius",
+      "material.stroke",
+      "material.shadow"
+    ],
+    "typography": [
+      "display",
+      "heading",
+      "body",
+      "numeric"
+    ],
+    "decorationAnchors": [],
+    "minContrast": 4.5,
+    "cjk": true
+  },
+  "prompt": "调用下方固定版本的 Remotion 模板。从全屏口播画面收紧遮罩，人物保持原比例，先上提再沿右下弧线旋落，顺时针倾斜约 23 度后回正。方形圆角小窗锁定在右下，底层录屏单独推近并恢复清晰。按配置替换两层素材与风格，复用运动源码。"
+}

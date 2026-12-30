@@ -1,0 +1,25 @@
+{
+  "template": "pip-spiral@0.1.0-review.1",
+  "variant": "styled",
+  "style": "annotation-rose@0.1.1",
+  "background": "studio-falloff@0.1.0",
+  "format": "landscape",
+  "fps": 30,
+  "durationInFrames": null,
+  "params": {
+    "context": true,
+    "subject": "",
+    "screen": "",
+    "text": "内容工作台",
+    "card1": "素材与目标",
+    "card2": "人物与场景",
+    "card3": "内容分镜",
+    "card4": "运动约束",
+    "start": 0.42,
+    "settle": 1.52,
+    "angle": 23,
+    "window": 0.445,
+    "push": 1.72,
+    "inset": 0
+  }
+}

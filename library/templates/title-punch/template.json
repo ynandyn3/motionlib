@@ -1,0 +1,82 @@
+{
+  "type": "template",
+  "id": "title-punch",
+  "name": "图标与大字放大",
+  "category": "typography",
+  "tags": [
+    "白模",
+    "口播",
+    "审稿",
+    "Antigravity",
+    "大字",
+    "放大",
+    "标题",
+    "图标",
+    "回弹",
+    "文字"
+  ],
+  "version": "0.1.0-review.1",
+  "dependencies": {
+    "npm": {
+      "remotion": "4.0.549",
+      "react": "19.3.1",
+      "zod": "4.6.7"
+    },
+    "assets": [
+      "white-model@1.0.0"
+    ]
+  },
+  "params": {
+    "text": "Antigravity",
+    "logo": "",
+    "at": 0.2,
+    "overshoot": 0.05,
+    "showLogo": true,
+    "context": true
+  },
+  "usage": "白模审稿版。图标和标题成组快速放大，轻微过冲后停稳。可替换文字、标志与触发时间。",
+  "previewStyle": "white-model@1.0.0",
+  "changelog": [
+    "0.1.0-review.1 根据用户截图与原片抽样制作，待确认节奏。"
+  ],
+  "variants": [
+    "styled"
+  ],
+  "formats": [
+    "landscape",
+    "portrait"
+  ],
+  "durationInFrames": 90,
+  "capacity": {
+    "landscape": {
+      "text": 14
+    },
+    "portrait": {
+      "text": 14
+    }
+  },
+  "styleRequirements": {
+    "slots": [
+      "palette.background",
+      "palette.surface",
+      "palette.primary",
+      "palette.secondary",
+      "palette.accent",
+      "palette.text",
+      "palette.textMuted",
+      "material.fill",
+      "material.radius",
+      "material.stroke",
+      "material.shadow"
+    ],
+    "typography": [
+      "display",
+      "heading",
+      "body",
+      "numeric"
+    ],
+    "decorationAnchors": [],
+    "minContrast": 4.5,
+    "cjk": true
+  }
+}

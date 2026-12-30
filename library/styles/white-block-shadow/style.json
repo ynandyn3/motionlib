@@ -1,0 +1,145 @@
+{
+  "type": "style",
+  "id": "white-block-shadow",
+  "version": "1.0.0",
+  "dependencies": {
+    "npm": {},
+    "assets": [
+      "noto-sans-sc-regular@1.0.0",
+      "source-han-sans-cn-heavy@1.0.0",
+      "solid@1.0.0",
+      "side-hustle-display@1.0.0"
+    ]
+  },
+  "params": {
+    "previewTemplate": "title-punch",
+    "previewParams": {
+      "text": "AI副业，有嘴用行",
+      "context": false,
+      "showLogo": false
+    },
+    "titleSamples": [
+      "AI副业，有嘴用行",
+      "0成本 净赚"
+    ]
+  },
+  "usage": "整行白字 #FEFEFE，纯黑描边 #000000，右下方叠一层黑色硬投影。使用按图重绘的粗方标题体，其他字由思源黑体 CN Heavy 补齐。",
+  "changelog": [
+    "1.0.0 纯白字面、黑边和右下硬投影，保留两行独立示例。"
+  ],
+  "tags": [
+    "AI副业",
+    "副业",
+    "0成本",
+    "净赚",
+    "白字",
+    "黑描边",
+    "硬投影",
+    "粗黑边",
+    "封面",
+    "立体字",
+    "标题字"
+  ],
+  "tokens": {
+    "palette": {
+      "background": "#F7EBDC",
+      "surface": "#FEFEFE",
+      "primary": "#FEFEFE",
+      "secondary": "#F7EBDC",
+      "accent": "#222222",
+      "text": "#000000",
+      "textMuted": "#514C44",
+      "series": [
+        "#FEFEFE",
+        "#000000"
+      ]
+    },
+    "typography": {
+      "display": {
+        "fontId": "side-hustle-display@1.0.0",
+        "weight": 900,
+        "letterSpacing": 0,
+        "lineHeight": 1.12,
+        "textTransform": "none",
+        "fallbackFontId": "source-han-sans-cn-heavy@1.0.0"
+      },
+      "heading": {
+        "fontId": "source-han-sans-cn-heavy@1.0.0",
+        "weight": 900,
+        "letterSpacing": 0,
+        "lineHeight": 1.12,
+        "textTransform": "none"
+      },
+      "body": {
+        "fontId": "noto-sans-sc-regular@1.0.0",
+        "weight": 400,
+        "letterSpacing": 0,
+        "lineHeight": 1.15,
+        "textTransform": "none"
+      },
+      "numeric": {
+        "fontId": "source-han-sans-cn-heavy@1.0.0",
+        "weight": 900,
+        "letterSpacing": 0,
+        "lineHeight": 1.12,
+        "textTransform": "none"
+      }
+    },
+    "material": {
+      "fill": "solid",
+      "stroke": "2px solid #000000",
+      "radius": 20,
+      "shadow": "none",
+      "glow": "none",
+      "grain": 0,
+      "blur": 0
+    },
+    "decorations": {},
+    "background": "solid@1.0.0",
+    "titleOutline": {
+      "widthEm": 0.064,
+      "split": "none",
+      "shadowEm": [
+        0.033,
+        0.063
+      ]
+    }
+  },
+  "provides": {
+    "slots": [
+      "palette.background",
+      "palette.surface",
+      "palette.primary",
+      "palette.secondary",
+      "palette.accent",
+      "palette.text",
+      "palette.textMuted",
+      "palette.series",
+      "material.fill",
+      "material.stroke",
+      "material.radius",
+      "material.shadow",
+      "material.glow",
+      "material.grain",
+      "material.blur",
+      "typography.display",
+      "typography.heading",
+      "typography.body",
+      "typography.numeric",
+      "titleOutline"
+    ],
+    "typography": [
+      "display",
+      "heading",
+      "body",
+      "numeric"
+    ],
+    "decorationAnchors": [],
+    "scripts": [
+      "latin",
+      "cjk"
+    ]
+  },
+  "name": "AI副业 · 白字黑影",
+  "category": "typography"
+}

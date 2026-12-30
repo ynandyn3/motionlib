@@ -1,0 +1,139 @@
+{
+  "type": "style",
+  "id": "profit-sticker",
+  "version": "1.0.0",
+  "dependencies": {
+    "npm": {},
+    "assets": [
+      "noto-sans-sc-regular@1.0.0",
+      "source-han-sans-cn-heavy@1.0.0",
+      "solid@1.0.0",
+      "profit-display@1.0.0"
+    ]
+  },
+  "params": {
+    "previewTemplate": "title-punch",
+    "previewParams": {
+      "text": "0成本 净赚",
+      "context": false,
+      "showLogo": false
+    }
+  },
+  "usage": "标题用第一个空格分色。前段白色 #FEFEFE，后段粉色 #FD9BB9，黑色外描边 #000000。原图五字按图重绘，其他字用思源黑体 CN Heavy。",
+  "changelog": [
+    "1.0.0 收录可换字的双色标题、黑色外描边和五字标题体。"
+  ],
+  "tags": [
+    "0成本",
+    "零成本",
+    "净赚",
+    "贴纸字",
+    "封面",
+    "粗黑边",
+    "白粉",
+    "大字",
+    "粉色",
+    "黑描边",
+    "白字",
+    "FD9BB9"
+  ],
+  "tokens": {
+    "palette": {
+      "background": "#F8E8D6",
+      "surface": "#FEFEFE",
+      "primary": "#FEFEFE",
+      "secondary": "#F8E8D6",
+      "accent": "#FD9BB9",
+      "text": "#000000",
+      "textMuted": "#53464A",
+      "series": [
+        "#FEFEFE",
+        "#FD9BB9",
+        "#000000"
+      ]
+    },
+    "typography": {
+      "display": {
+        "fontId": "profit-display@1.0.0",
+        "weight": 900,
+        "letterSpacing": 0,
+        "lineHeight": 1.12,
+        "textTransform": "none",
+        "fallbackFontId": "source-han-sans-cn-heavy@1.0.0"
+      },
+      "heading": {
+        "fontId": "source-han-sans-cn-heavy@1.0.0",
+        "weight": 900,
+        "letterSpacing": 0,
+        "lineHeight": 1.12,
+        "textTransform": "none"
+      },
+      "body": {
+        "fontId": "noto-sans-sc-regular@1.0.0",
+        "weight": 400,
+        "letterSpacing": 0,
+        "lineHeight": 1.15,
+        "textTransform": "none"
+      },
+      "numeric": {
+        "fontId": "source-han-sans-cn-heavy@1.0.0",
+        "weight": 900,
+        "letterSpacing": 0,
+        "lineHeight": 1.12,
+        "textTransform": "none"
+      }
+    },
+    "material": {
+      "fill": "solid",
+      "stroke": "2px solid #000000",
+      "radius": 20,
+      "shadow": "none",
+      "glow": "none",
+      "grain": 0,
+      "blur": 0
+    },
+    "decorations": {},
+    "background": "solid@1.0.0",
+    "titleOutline": {
+      "widthEm": 0.08,
+      "split": "first-space"
+    }
+  },
+  "provides": {
+    "slots": [
+      "palette.background",
+      "palette.surface",
+      "palette.primary",
+      "palette.secondary",
+      "palette.accent",
+      "palette.text",
+      "palette.textMuted",
+      "palette.series",
+      "material.fill",
+      "material.stroke",
+      "material.radius",
+      "material.shadow",
+      "material.glow",
+      "material.grain",
+      "material.blur",
+      "typography.display",
+      "typography.heading",
+      "typography.body",
+      "typography.numeric",
+      "titleOutline"
+    ],
+    "typography": [
+      "display",
+      "heading",
+      "body",
+      "numeric"
+    ],
+    "decorationAnchors": [],
+    "scripts": [
+      "latin",
+      "cjk"
+    ]
+  },
+  "name": "0成本 净赚 · 白粉黑边",
+  "category": "typography"
+}

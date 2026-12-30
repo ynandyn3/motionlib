@@ -1,0 +1,26 @@
+{
+  "type": "font",
+  "id": "source-han-sans-cn-heavy",
+  "version": "1.0.0",
+  "dependencies": {
+    "npm": {},
+    "assets": []
+  },
+  "params": {},
+  "usage": "思源黑体 CN Heavy，来自本机指定的 ChatCut 字体文件。",
+  "changelog": [
+    "1.0.0 初始发布。"
+  ],
+  "source": "https://github.com/adobe-fonts/source-han-sans",
+  "license": "OFL-1.1",
+  "scripts": [
+    "latin",
+    "cjk"
+  ],
+  "faces": [
+    {
+      "file": "heavy.ttf",
+      "weight": 900
+    }
+  ]
+}

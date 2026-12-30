@@ -1,0 +1,12 @@
+{
+  "url": "https://motionface.cc/?recording=7f6a33d3-83e5-4c41-89fe-0910881e46c6",
+  "author": "sxhzju",
+  "dimensions": "1080 × 1102",
+  "seconds": 2.048,
+  "observations": [
+    "0–0.5 秒短信和头像发生透视偏移",
+    "1.2 秒高亮约一半",
+    "1.7–2 秒高亮完成并保持"
+  ],
+  "method": "播放器分段抽样，独立实现。未导入原站代码或视频。"
+}

@@ -1,0 +1,103 @@
+<!doctype html>
+<meta charset="UTF-8" />
+<title>动效图鉴 · 逐条绘制检查</title>
+<h1>动效图鉴 · 逐条绘制检查</h1>
+<button id="start">开始检查</button>
+<pre id="report"></pre>
+<canvas id="preview"></canvas>
+<pre id="failed"></pre>
+<script type="module">
+  import { painter } from '/web/effects/paint.ts';
+  const start = document.querySelector('#start'),
+    report = document.querySelector('#report'),
+    canvas = document.querySelector('#preview'),
+    failed = document.querySelector('#failed');
+  async function sampleVideo(e) {
+    const v = document.createElement('video');
+    const wait = (event) =>
+      new Promise((resolve, reject) => {
+        const timer = setTimeout(() => done(Error('等待视频超时')), 8000);
+        const onError = () => done(Error('视频加载失败'));
+        const ok = () => done();
+        function done(error) {
+          clearTimeout(timer);
+          v.removeEventListener(event, ok);
+          v.removeEventListener('error', onError);
+          error ? reject(error) : resolve();
+        }
+        v.addEventListener(event, ok);
+        v.addEventListener('error', onError);
+      });
+    const ready = wait('loadeddata');
+    v.preload = 'auto';
+    v.muted = true;
+    v.src = '/effects/' + e.preview.video;
+    await ready;
+    if (Math.abs(v.duration - e.preview.cycle) > 0.06)
+      throw Error('时长不符 ' + v.duration);
+    canvas.width = v.videoWidth;
+    canvas.height = v.videoHeight;
+    const ctx = canvas.getContext('2d');
+    return async (t) => {
+      const pending = wait('seeked');
+      v.currentTime = t;
+      await pending;
+      ctx.drawImage(v, 0, 0);
+    };
+  }
+  start.onclick = async () => {
+    start.disabled = true;
+    const items = await (await fetch('/effects/catalog.json')).json();
+    let errors = 0,
+      j = 0,
+      identical = 0;
+    failed.textContent = '';
+    const seen = new Set();
+    const sample = document.createElement('canvas');
+    sample.width = 120;
+    sample.height = 64;
+    const ctx = sample.getContext('2d', { willReadFrequently: true });
+    for (const e of items) {
+      try {
+        const draw =
+          'video' in e.preview
+            ? await sampleVideo(e)
+            : await painter(canvas, e);
+        let hashes = [];
+        for (const t of [0.125, 0.395, 0.704, 0.892]) {
+          await draw(t * e.preview.cycle);
+          ctx.clearRect(0, 0, 120, 64);
+          ctx.drawImage(canvas, 0, 0, 120, 64);
+          const pixels = ctx.getImageData(0, 0, 120, 64).data;
+          let hash = 0;
+          for (let i = 0; i < pixels.length; i += 1)
+            hash = Math.imul(hash ^ pixels[i], 16777619);
+          hashes.push(hash);
+        }
+        if (new Set(hashes).size < 2) throw Error('未检测到帧变化');
+        if (!e.prompt.trim()) throw Error('没有 Prompt');
+        const fingerprint = hashes.join('/');
+        if (seen.has(fingerprint)) {
+          identical++;
+          failed.textContent += '重复示意 ' + e.id + '\n';
+        }
+        seen.add(fingerprint);
+      } catch (err) {
+        errors++;
+        failed.textContent += '错误 ' + e.id + ' ' + err + '\n';
+      }
+      j++;
+      report.textContent =
+        j +
+        '/' +
+        items.length +
+        ' · 错误 ' +
+        errors +
+        ' · 相同的四帧 ' +
+        identical;
+      if (j % 12 === 0) await new Promise((r) => setTimeout(r, 0));
+    }
+    report.textContent += ' · 完成';
+    start.disabled = false;
+  };
+</script>

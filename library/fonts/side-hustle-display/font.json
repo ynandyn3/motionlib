@@ -1,0 +1,44 @@
+{
+  "type": "font",
+  "id": "side-hustle-display",
+  "version": "1.0.0",
+  "name": "AI副业 · 粗方标题体",
+  "category": "display",
+  "tags": [
+    "AI副业",
+    "副业",
+    "0成本",
+    "净赚",
+    "白字",
+    "黑描边",
+    "硬投影",
+    "粗黑边",
+    "封面",
+    "立体字",
+    "标题字"
+  ],
+  "dependencies": {
+    "npm": {},
+    "assets": []
+  },
+  "params": {
+    "sample": "AI副业，有嘴用行\n0成本 净赚",
+    "previewStyle": "white-block-shadow"
+  },
+  "usage": "根据封面上下两行重绘 14 个字符和空格。搭配「白字黑影」风格使用，其他文字由思源黑体 CN Heavy 补齐。",
+  "changelog": [
+    "1.0.0 按图重绘两行封面字形，含实心衬底。"
+  ],
+  "source": "urn:uuid:292d56b3-b047-40e7-a68a-a2a7bde8bef9",
+  "license": "LicenseRef-UserReference",
+  "scripts": [
+    "latin",
+    "cjk"
+  ],
+  "faces": [
+    {
+      "file": "side-hustle-display.ttf",
+      "weight": 900
+    }
+  ]
+}

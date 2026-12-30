@@ -1,0 +1,41 @@
+{
+  "type": "font",
+  "id": "profit-display",
+  "version": "1.0.0",
+  "name": "0成本 净赚 · 五字标题体",
+  "category": "display",
+  "tags": [
+    "0成本",
+    "零成本",
+    "净赚",
+    "贴纸字",
+    "封面",
+    "粗黑边",
+    "白粉",
+    "大字"
+  ],
+  "dependencies": {
+    "npm": {},
+    "assets": []
+  },
+  "params": {
+    "sample": "0成本 净赚",
+    "previewStyle": "profit-sticker"
+  },
+  "usage": "按参考图重绘 0、成、本、净、赚，含空格。搭配「白粉黑边」风格可自动用思源黑体 CN Heavy 补齐其他字。",
+  "changelog": [
+    "1.0.0 五个标题字形和空格，保留手绘轮廓源码。"
+  ],
+  "source": "urn:uuid:1ba3b652-30a1-484d-9a6e-e2e8a67858b2",
+  "license": "LicenseRef-UserReference",
+  "scripts": [
+    "latin",
+    "cjk"
+  ],
+  "faces": [
+    {
+      "file": "profit-display.ttf",
+      "weight": 900
+    }
+  ]
+}

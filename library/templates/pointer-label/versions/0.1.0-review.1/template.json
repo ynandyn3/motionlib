@@ -1,0 +1,95 @@
+{
+  "type": "template",
+  "id": "pointer-label",
+  "name": "点击跟随小标签",
+  "category": "interface",
+  "tags": [
+    "白模",
+    "口播",
+    "审稿",
+    "Antigravity",
+    "粉色",
+    "小标签",
+    "标注",
+    "鼠标",
+    "点击",
+    "界面"
+  ],
+  "version": "0.1.0-review.1",
+  "dependencies": {
+    "npm": {
+      "remotion": "4.0.549",
+      "react": "19.3.1",
+      "zod": "4.6.7"
+    },
+    "assets": [
+      "white-model@1.0.0"
+    ]
+  },
+  "params": {
+    "text": "自动化",
+    "next": "插件与技能",
+    "row": "Automations",
+    "nextRow": "Customizations",
+    "times": [
+      0.46,
+      2.52
+    ],
+    "anchorX": 0.37,
+    "anchorY": 0.21,
+    "showGuide": true,
+    "showCursor": true,
+    "context": true
+  },
+  "usage": "白模审稿版。指针点按后标签在目标旁淡入，切换时旧标签淡出。绑定玫粉批注即可查看粉色效果。",
+  "previewStyle": "white-model@1.0.0",
+  "changelog": [
+    "0.1.0-review.1 根据用户截图与原片抽样制作，待确认节奏。"
+  ],
+  "variants": [
+    "styled"
+  ],
+  "formats": [
+    "landscape",
+    "portrait"
+  ],
+  "durationInFrames": 126,
+  "capacity": {
+    "landscape": {
+      "text": 8,
+      "next": 8,
+      "row": 18,
+      "nextRow": 18
+    },
+    "portrait": {
+      "text": 8,
+      "next": 8,
+      "row": 18,
+      "nextRow": 18
+    }
+  },
+  "styleRequirements": {
+    "slots": [
+      "palette.background",
+      "palette.surface",
+      "palette.primary",
+      "palette.secondary",
+      "palette.accent",
+      "palette.text",
+      "palette.textMuted",
+      "material.fill",
+      "material.radius",
+      "material.stroke",
+      "material.shadow"
+    ],
+    "typography": [
+      "display",
+      "heading",
+      "body",
+      "numeric"
+    ],
+    "decorationAnchors": [],
+    "minContrast": 4.5,
+    "cjk": true
+  }
+}

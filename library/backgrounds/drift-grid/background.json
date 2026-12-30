@@ -1,0 +1,22 @@
+{
+  "type": "background",
+  "id": "drift-grid",
+  "version": "1.0.0",
+  "dependencies": {
+    "npm": {
+      "remotion": "4.0.549"
+    },
+    "assets": []
+  },
+  "params": {
+    "spacing": 96,
+    "speed": 0.4
+  },
+  "usage": "使用当前风格的背景色。 spacing 控制网格间距，speed 控制每帧漂移像素。",
+  "changelog": [
+    "1.0.0 初始发布。"
+  ],
+  "tags": [
+    "基础"
+  ]
+}

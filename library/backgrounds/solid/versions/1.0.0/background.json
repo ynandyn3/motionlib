@@ -1,0 +1,19 @@
+{
+  "type": "background",
+  "id": "solid",
+  "version": "1.0.0",
+  "dependencies": {
+    "npm": {
+      "remotion": "4.0.549"
+    },
+    "assets": []
+  },
+  "params": {},
+  "usage": "使用当前风格的背景色。",
+  "changelog": [
+    "1.0.0 初始发布。"
+  ],
+  "tags": [
+    "基础"
+  ]
+}

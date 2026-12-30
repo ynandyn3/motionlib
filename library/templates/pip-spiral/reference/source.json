@@ -1,0 +1,15 @@
+{
+  "url": "https://motionface.cc/?recording=24c4cf6a-0746-47e5-8dfc-f1db46c13fad",
+  "author": "chenyuxiaojin",
+  "dimensions": "1920 × 1080",
+  "seconds": 3.050667,
+  "observations": [
+    "0.4 秒全屏",
+    "0.7 秒缩到中上方，顺时针倾斜",
+    "1 秒小窗位于右下，仍在旋转",
+    "1.3 秒接近回正，背景推进",
+    "1.7–2.7 秒贴右下角，边长约画高 44.5%，背景逐渐清晰",
+    "原站另标注 https://qieman-shots.pages.dev/#/s/eb92f73214"
+  ],
+  "method": "播放器分段抽样，独立实现。未导入原站代码或视频。"
+}

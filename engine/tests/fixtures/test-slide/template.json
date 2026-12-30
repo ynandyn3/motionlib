@@ -1,0 +1,50 @@
+{
+  "id": "test-slide",
+  "type": "template",
+  "version": "1.0.0",
+  "dependencies": {
+    "npm": {
+      "remotion": "4.0.549"
+    },
+    "assets": []
+  },
+  "params": {
+    "text": "运动测试"
+  },
+  "usage": "仅用于测试。",
+  "changelog": [
+    "初始化"
+  ],
+  "category": "fixture",
+  "tags": [
+    "test"
+  ],
+  "variants": [
+    "styled",
+    "geometric"
+  ],
+  "formats": [
+    "landscape",
+    "portrait"
+  ],
+  "durationInFrames": 60,
+  "capacity": {
+    "landscape": {
+      "text": 16
+    },
+    "portrait": {
+      "text": 8
+    }
+  },
+  "styleRequirements": {
+    "slots": [
+      "palette.primary"
+    ],
+    "typography": [
+      "display"
+    ],
+    "decorationAnchors": [],
+    "cjk": true,
+    "minContrast": 4.5
+  }
+}

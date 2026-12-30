@@ -1,0 +1,110 @@
+{
+  "type": "style",
+  "id": "geometric",
+  "version": "1.0.0",
+  "dependencies": {
+    "npm": {},
+    "assets": [
+      "noto-sans-sc-regular@1.0.0",
+      "solid@1.0.0"
+    ]
+  },
+  "params": {},
+  "usage": "几何预览专用中性灰白风格。",
+  "changelog": [
+    "1.0.0 初始发布。"
+  ],
+  "tags": [
+    "运动检查"
+  ],
+  "tokens": {
+    "palette": {
+      "background": "#202124",
+      "surface": "#494b50",
+      "primary": "#e3e4e6",
+      "secondary": "#a3a6ab",
+      "accent": "#b4b6ba",
+      "text": "#ffffff",
+      "textMuted": "#d3d5d9",
+      "series": [
+        "#cccccc",
+        "#999999"
+      ]
+    },
+    "typography": {
+      "display": {
+        "fontId": "noto-sans-sc-regular@1.0.0",
+        "weight": 400,
+        "letterSpacing": 0,
+        "lineHeight": 1.15,
+        "textTransform": "none"
+      },
+      "heading": {
+        "fontId": "noto-sans-sc-regular@1.0.0",
+        "weight": 400,
+        "letterSpacing": 0,
+        "lineHeight": 1.15,
+        "textTransform": "none"
+      },
+      "body": {
+        "fontId": "noto-sans-sc-regular@1.0.0",
+        "weight": 400,
+        "letterSpacing": 0,
+        "lineHeight": 1.15,
+        "textTransform": "none"
+      },
+      "numeric": {
+        "fontId": "noto-sans-sc-regular@1.0.0",
+        "weight": 400,
+        "letterSpacing": 0,
+        "lineHeight": 1.15,
+        "textTransform": "none"
+      }
+    },
+    "material": {
+      "fill": "solid",
+      "stroke": "none",
+      "radius": 0,
+      "shadow": "none",
+      "glow": "none",
+      "grain": 0,
+      "blur": 0
+    },
+    "decorations": {},
+    "background": "solid@1.0.0"
+  },
+  "provides": {
+    "slots": [
+      "palette.background",
+      "palette.surface",
+      "palette.primary",
+      "palette.secondary",
+      "palette.accent",
+      "palette.text",
+      "palette.textMuted",
+      "palette.series",
+      "material.fill",
+      "material.stroke",
+      "material.radius",
+      "material.shadow",
+      "material.glow",
+      "material.grain",
+      "material.blur",
+      "typography.display",
+      "typography.heading",
+      "typography.body",
+      "typography.numeric"
+    ],
+    "typography": [
+      "display",
+      "heading",
+      "body",
+      "numeric"
+    ],
+    "decorationAnchors": [],
+    "scripts": [
+      "latin",
+      "cjk"
+    ]
+  }
+}

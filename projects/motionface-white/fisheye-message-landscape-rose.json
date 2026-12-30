@@ -1,0 +1,32 @@
+{
+  "template": "fisheye-message@0.1.0-review.1",
+  "variant": "styled",
+  "style": "annotation-rose@0.1.1",
+  "background": "studio-falloff@0.1.0",
+  "format": "landscape",
+  "fps": 30,
+  "durationInFrames": null,
+  "params": {
+    "context": true,
+    "source": "",
+    "sender": "消息通知",
+    "time": "今天  09:41",
+    "line1": "你提交的申请已通过审核，",
+    "line2": "请在预约时间内到达现场。",
+    "prefix": "打开",
+    "text": "通行码",
+    "suffix": "，扫码进入。",
+    "line4": "请保留这条消息。",
+    "strength": 1,
+    "moire": 0.14,
+    "vignette": 0.28,
+    "at": 1.04,
+    "wipe": 0.32,
+    "region": [
+      0.28,
+      0.55,
+      0.22,
+      0.08
+    ]
+  }
+}

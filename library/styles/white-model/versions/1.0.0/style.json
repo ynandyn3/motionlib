@@ -1,0 +1,119 @@
+{
+  "type": "style",
+  "id": "white-model",
+  "version": "1.0.0",
+  "dependencies": {
+    "npm": {},
+    "assets": [
+      "noto-sans-sc-regular@1.0.0",
+      "source-han-sans-cn-heavy@1.0.0",
+      "solid@1.0.0"
+    ]
+  },
+  "params": {},
+  "usage": "保留可读文字与素材层级的中性白模。可换成玫粉批注或琥珀金属，运动代码不变。",
+  "changelog": [
+    "1.0.0 白模风格，独立绑定字体、面板和标签。"
+  ],
+  "tags": [
+    "白模",
+    "白膜",
+    "灰阶",
+    "口播"
+  ],
+  "tokens": {
+    "palette": {
+      "background": "#E7E9EC",
+      "surface": "#FFFFFF",
+      "primary": "#525965",
+      "secondary": "#B6BCC5",
+      "accent": "#363B45",
+      "text": "#1D2229",
+      "textMuted": "#656C78",
+      "series": [
+        "#7C8694",
+        "#D6DAE0"
+      ]
+    },
+    "typography": {
+      "display": {
+        "fontId": "source-han-sans-cn-heavy@1.0.0",
+        "weight": 900,
+        "letterSpacing": 0,
+        "lineHeight": 1.12,
+        "textTransform": "none"
+      },
+      "heading": {
+        "fontId": "source-han-sans-cn-heavy@1.0.0",
+        "weight": 900,
+        "letterSpacing": 0,
+        "lineHeight": 1.12,
+        "textTransform": "none"
+      },
+      "body": {
+        "fontId": "noto-sans-sc-regular@1.0.0",
+        "weight": 400,
+        "letterSpacing": 0,
+        "lineHeight": 1.15,
+        "textTransform": "none"
+      },
+      "numeric": {
+        "fontId": "source-han-sans-cn-heavy@1.0.0",
+        "weight": 900,
+        "letterSpacing": 0,
+        "lineHeight": 1.12,
+        "textTransform": "none"
+      }
+    },
+    "material": {
+      "fill": "solid",
+      "stroke": "2px solid #FFFFFFD9",
+      "radius": 22,
+      "shadow": "0 14px 32px #29344524, 0 2px 6px #26304410, inset 0 -3px 5px #2A334014",
+      "glow": "none",
+      "grain": 0,
+      "blur": 0,
+      "finishes": {
+        "label": "linear-gradient(145deg,#FFFFFF,#F1F2F4)"
+      }
+    },
+    "decorations": {},
+    "background": "solid@1.0.0"
+  },
+  "provides": {
+    "slots": [
+      "palette.background",
+      "palette.surface",
+      "palette.primary",
+      "palette.secondary",
+      "palette.accent",
+      "palette.text",
+      "palette.textMuted",
+      "palette.series",
+      "material.fill",
+      "material.stroke",
+      "material.radius",
+      "material.shadow",
+      "material.glow",
+      "material.grain",
+      "material.blur",
+      "typography.display",
+      "typography.heading",
+      "typography.body",
+      "typography.numeric"
+    ],
+    "typography": [
+      "display",
+      "heading",
+      "body",
+      "numeric"
+    ],
+    "decorationAnchors": [],
+    "scripts": [
+      "latin",
+      "cjk"
+    ]
+  },
+  "name": "白模 · 柔光灰阶",
+  "category": "neutral"
+}

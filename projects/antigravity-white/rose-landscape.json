@@ -1,0 +1,24 @@
+{
+  "template": "pointer-label@0.1.0-review.1",
+  "variant": "styled",
+  "style": "annotation-rose@0.1.0",
+  "background": "studio-falloff@0.1.0",
+  "format": "landscape",
+  "fps": 30,
+  "durationInFrames": null,
+  "params": {
+    "text": "自动化",
+    "next": "插件与技能",
+    "row": "Automations",
+    "nextRow": "Customizations",
+    "times": [
+      0.46,
+      2.52
+    ],
+    "anchorX": 0.37,
+    "anchorY": 0.21,
+    "showGuide": true,
+    "showCursor": true,
+    "context": true
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "template": "speaker-orbit@0.1.0-review.1",
+  "variant": "styled",
+  "style": "white-model@1.0.0",
+  "background": "solid@1.0.0",
+  "format": "portrait",
+  "fps": 30,
+  "durationInFrames": null,
+  "params": {
+    "text": "核心功能",
+    "subject": "",
+    "images": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "cues": [
+      {
+        "at": 1.25,
+        "item": 1,
+        "hold": 1.45
+      },
+      {
+        "at": 4.4,
+        "item": 7,
+        "hold": 1.55,
+        "label": "应用场景"
+      }
+    ],
+    "turns": 0.72,
+    "zoom": 1,
+    "context": true
+  }
+}

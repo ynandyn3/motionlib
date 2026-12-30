@@ -1,0 +1,108 @@
+{
+  "type": "template",
+  "id": "speaker-orbit",
+  "name": "人物环绕与口播聚焦",
+  "category": "intro",
+  "tags": [
+    "白模",
+    "口播",
+    "审稿",
+    "Antigravity",
+    "环绕",
+    "素材",
+    "局部放大",
+    "人物",
+    "卡片",
+    "透视"
+  ],
+  "version": "0.1.0-review.1",
+  "dependencies": {
+    "npm": {
+      "remotion": "4.0.549",
+      "react": "19.3.1",
+      "zod": "4.6.7"
+    },
+    "assets": [
+      "white-model@1.0.0"
+    ]
+  },
+  "params": {
+    "text": "核心功能",
+    "subject": "",
+    "images": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "cues": [
+      {
+        "at": 1.25,
+        "item": 1,
+        "hold": 1.45
+      },
+      {
+        "at": 4.4,
+        "item": 7,
+        "hold": 1.55,
+        "label": "应用场景"
+      }
+    ],
+    "turns": 0.72,
+    "zoom": 1.0,
+    "context": true
+  },
+  "usage": "白模审稿版。卡片绕主体前后穿行。按 cues 指定第几张、触发秒数和停留时长。",
+  "previewStyle": "white-model@1.0.0",
+  "changelog": [
+    "0.1.0-review.1 根据用户截图与原片抽样制作，待确认节奏。"
+  ],
+  "variants": [
+    "styled"
+  ],
+  "formats": [
+    "landscape",
+    "portrait"
+  ],
+  "durationInFrames": 240,
+  "capacity": {
+    "landscape": {
+      "text": 7
+    },
+    "portrait": {
+      "text": 7
+    }
+  },
+  "styleRequirements": {
+    "slots": [
+      "palette.background",
+      "palette.surface",
+      "palette.primary",
+      "palette.secondary",
+      "palette.accent",
+      "palette.text",
+      "palette.textMuted",
+      "material.fill",
+      "material.radius",
+      "material.stroke",
+      "material.shadow"
+    ],
+    "typography": [
+      "display",
+      "heading",
+      "body",
+      "numeric"
+    ],
+    "decorationAnchors": [],
+    "minContrast": 4.5,
+    "cjk": true
+  }
+}
